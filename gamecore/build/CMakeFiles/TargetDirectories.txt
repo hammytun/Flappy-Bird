@@ -1,0 +1,3 @@
+/src/gamecore/build/CMakeFiles/game-core.dir
+/src/gamecore/build/CMakeFiles/edit_cache.dir
+/src/gamecore/build/CMakeFiles/rebuild_cache.dir
